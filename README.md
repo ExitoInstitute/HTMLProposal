@@ -26,4 +26,11 @@ the design and the things Wix classic cannot do.
 - **Forms:** connect them to the form service the owner picks (email copy to the visitor + Google Sheets). Today they only show the thank-you message; nothing is sent.
 - **Tours:** `waivers.applecreekcv.com/tours` is paused. To embed it, the new host's domain must be added to the waiver system's `frame-ancestors` setting (the Waiver session handles that).
 - **Content:** new photos, Summer Camp dates and prices for the coming season, ages (7–12 or 7–14), Airbnb pet policy, the Boarding page (content needed) and Sayre's contact for Riding Academy.
-- **Meta tag:** remove `noindex` and set real page titles and descriptions for SEO.
+- **Meta tag:** remove `noindex` (titles, descriptions and structured data are already in place, see SEO below).
+
+## SEO
+
+- Each page has its own title (66 characters or fewer) and meta description (95–158 characters), a canonical tag pointing to the live applecreekcv.com URL, and Open Graph and Twitter tags for link previews.
+- JSON-LD structured data: LocalBusiness on Home, a Service with the package prices on Barn, BreadcrumbList on every inner page, and FAQPage built from each page's visible FAQ. The alcohol question is left out on purpose.
+- One H1 per page, and every image has alt text.
+- When this version goes live: remove `noindex`, publish a `sitemap.xml`, keep the same URLs as the Wix site (or add 301 redirects), confirm the business phone number, and add `telephone` and `openingHours` to the LocalBusiness data.
