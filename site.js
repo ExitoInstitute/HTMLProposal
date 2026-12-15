@@ -35,7 +35,7 @@ document.body.insertAdjacentHTML('beforeend', `
       <div>
         <a class="logo" href="index.html"><img src="${LOGO}" alt="Apple Creek Farms home" width="147" height="64"></a>
         <p style="margin-top:16px">7324 Crow Canyon Rd,<br>Castro Valley, CA 94552</p>
-        <p>Office hours: 9:00 am – 6:00 pm</p>
+        <p>Office hours: Monday–Friday, 9:00 am – 6:00 pm</p>
         <a class="link" href="https://www.google.com/maps/dir//7324+Crow+Canyon+Rd,+Castro+Valley,+CA+94552" target="_blank" rel="noopener">Get directions</a>
       </div>
       <div>
